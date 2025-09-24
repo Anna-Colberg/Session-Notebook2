@@ -1,0 +1,30 @@
+ls - listet verzeichnis auf
+cd - wechseln ins homeverzeichnis
+cd .. - wechseln in übergeordnete Ordner
+pwd - zeigt den aktuellen Verzeichnispfad
+touch - erstellen einer Datei
+mkdir - erstellen neuer Ordner
+mv - verschieben oder umbennenen einer Datei
+rm -rf - löschen einer Datei/Ordner
+cat - zeigt den Inhalt einer bestimmten Datei
+code . - wechselt zu visual studio code
+cd + foldername - wechselt ins verzeichnis des Ordners 
+git init - aktiviert git
+ls -a - zeigt versteckte Objekte
+git status - zeigt den Status an
+git commit -m - Commiten mit Nachricht
+git add. - adden
+git restore. - commit vorgänger
+git remote -v - remote Verbindung
+git remote add origin - 
+git push (-u origin main) - muss man nur 1x anwenden - schieben
+git pull - holen
+git clone + adresse von github-Profil/Repo
+log --oneline - commits anzeigen
+git switch (-c) + branchname - einen neuen branch erstellen bzw ohne -c von branch zu branch wechseln
+
+weitere tipps:
+.txt
+.html
+.css
+.md
